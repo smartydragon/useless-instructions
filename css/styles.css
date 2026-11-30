@@ -1,4 +1,4 @@
-* { width: fit-content; height: fit-content;}
+* :not(#catNotFound) { width: fit-content; height: fit-content;}
 
 body { max-width: 700px; margin: 16px; color: black; background: url("../assets/images/paper.jpg"); } 
 h1 { margin: 4px 0; font-size: 40px; }
